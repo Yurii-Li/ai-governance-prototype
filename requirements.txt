@@ -1,0 +1,4 @@
+# Core application: Python standard library only. Dependencies below reproduce the ML experiment.
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8

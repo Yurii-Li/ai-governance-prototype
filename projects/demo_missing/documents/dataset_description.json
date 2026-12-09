@@ -1,0 +1,27 @@
+{
+  "document_id": "DOC-004",
+  "project_id": "ML-001",
+  "document_type": "dataset_description",
+  "document_version": "1.0",
+  "model_version": "1.0.0",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "author": "Демонстраційний генератор (синтетичні дані)",
+  "artifact_refs": [
+    "artifacts/synthetic_dataset.csv"
+  ],
+  "source": "",
+  "dataset_version": "1.0",
+  "features": [
+    "annual_income",
+    "debt_ratio",
+    "late_payments",
+    "credit_history_months",
+    "savings"
+  ],
+  "split": {
+    "train": 1875,
+    "test": 625
+  },
+  "limitations": "Не репрезентує реальних позичальників або кредитну поведінку."
+}

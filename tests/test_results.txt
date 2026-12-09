@@ -1,0 +1,17 @@
+test_all_demo_expected (test_engine.EngineTests.test_all_demo_expected) ... ok
+test_bad_field_and_artifact (test_engine.EngineTests.test_bad_field_and_artifact) ... ok
+test_bad_rules (test_engine.EngineTests.test_bad_rules) ... ok
+test_forbidden (test_engine.EngineTests.test_forbidden) ... ok
+test_manual (test_engine.EngineTests.test_manual) ... ok
+test_not_applicable_training (test_engine.EngineTests.test_not_applicable_training) ... ok
+test_path_security (test_engine.EngineTests.test_path_security) ... ok
+test_reports (test_engine.EngineTests.test_reports) ... ok
+test_unknown_training (test_engine.EngineTests.test_unknown_training) ... ok
+test_zero_false_filled (test_engine.EngineTests.test_zero_false_filled) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.031s
+
+OK
+
+GUI smoke test: PASS (Linux/Xvfb); Windows launcher not executed.

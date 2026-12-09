@@ -1,0 +1,14 @@
+{
+  "document_id": "DOC-001",
+  "project_id": "ML-001",
+  "document_type": "system_description",
+  "document_version": "1.0",
+  "model_version": "1.0.0",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "author": "Демонстраційний генератор (синтетичні дані)",
+  "artifact_refs": [],
+  "system_name": "Credit Risk Classifier — навчальний приклад",
+  "intended_purpose": "Умовне оцінювання кредитоспроможності фізичних осіб; синтетичні дані, не для реальних рішень.",
+  "provider": "Умовний постачальник (навчальний приклад)"
+}

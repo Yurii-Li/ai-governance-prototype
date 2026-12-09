@@ -1,0 +1,37 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "n": 2500,
+  "train": 1875,
+  "test": 625,
+  "positive_count": 753,
+  "metrics": {
+    "accuracy": 0.752,
+    "precision": 0.6341463414634146,
+    "recall": 0.4148936170212766,
+    "f1_score": 0.5016077170418006,
+    "roc_auc": 0.7983835629777497
+  },
+  "stress_metrics": {
+    "accuracy": 0.7504,
+    "precision": 0.58,
+    "recall": 0.6170212765957447,
+    "f1_score": 0.5979381443298969,
+    "roc_auc": 0.7955596669750231
+  },
+  "confusion_matrix": [
+    [
+      392,
+      45
+    ],
+    [
+      110,
+      78
+    ]
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0"
+  }
+}

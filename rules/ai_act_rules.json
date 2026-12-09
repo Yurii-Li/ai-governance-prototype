@@ -1,0 +1,450 @@
+{
+  "version": "1.0.0",
+  "legal_reference": "Regulation (EU) 2024/1689 — Articles 9–15, 72; Annex IV; selected formal checks only. https://eur-lex.europa.eu/eli/reg/2024/1689",
+  "rules": [
+    {
+      "id": "R01",
+      "title": "Загальний опис системи",
+      "legal_basis": {
+        "article": "11",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "system_description.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "system_name",
+        "intended_purpose",
+        "provider",
+        "model_version"
+      ],
+      "recommendation": "Підготувати або доповнити system_description.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "system_name": "str",
+        "intended_purpose": "str",
+        "provider": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R02",
+      "title": "Опис архітектури",
+      "legal_basis": {
+        "article": "11",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "architecture.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "components",
+        "interactions"
+      ],
+      "recommendation": "Підготувати або доповнити architecture.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "components": "list",
+        "interactions": "list"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R03",
+      "title": "Реєстр ризиків",
+      "legal_basis": {
+        "article": "9",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "risk_register.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "risks",
+        "assessment_method",
+        "mitigation_measures"
+      ],
+      "recommendation": "Підготувати або доповнити risk_register.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "risks": "list",
+        "assessment_method": "str",
+        "mitigation_measures": "list"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R04",
+      "title": "Опис наборів даних",
+      "legal_basis": {
+        "article": "10",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider",
+        "training_data_used": true
+      },
+      "document": "dataset_description.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "source",
+        "dataset_version",
+        "features",
+        "split",
+        "limitations"
+      ],
+      "recommendation": "Підготувати або доповнити dataset_description.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "source": "str",
+        "dataset_version": "str",
+        "features": "list",
+        "split": "dict",
+        "limitations": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R05",
+      "title": "Звіт про якість даних",
+      "legal_basis": {
+        "article": "10",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider",
+        "training_data_used": true
+      },
+      "document": "data_quality_report.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "missing_values",
+        "duplicate_rows",
+        "checks",
+        "findings"
+      ],
+      "recommendation": "Підготувати або доповнити data_quality_report.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "missing_values": "int",
+        "duplicate_rows": "int",
+        "checks": "list",
+        "findings": "str"
+      },
+      "ranges": {
+        "missing_values": [
+          0,
+          1000000000000
+        ],
+        "duplicate_rows": [
+          0,
+          1000000000000
+        ]
+      }
+    },
+    {
+      "id": "R06",
+      "title": "Опис навчання моделі",
+      "legal_basis": {
+        "article": "11",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider",
+        "training_data_used": true
+      },
+      "document": "training_report.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "algorithm",
+        "hyperparameters",
+        "environment",
+        "random_seed"
+      ],
+      "recommendation": "Підготувати або доповнити training_report.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "algorithm": "str",
+        "hyperparameters": "dict",
+        "environment": "dict",
+        "random_seed": "int"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R07",
+      "title": "Звіт про тестування",
+      "legal_basis": {
+        "article": "15",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "testing_report.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "test_dataset.dataset_id",
+        "test_dataset.dataset_version",
+        "test_dataset.sample_count",
+        "testing_method",
+        "metrics",
+        "acceptance_criteria",
+        "results"
+      ],
+      "recommendation": "Підготувати або доповнити testing_report.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "test_dataset": "dict",
+        "test_dataset.dataset_id": "str",
+        "test_dataset.dataset_version": "str",
+        "test_dataset.sample_count": "int",
+        "testing_method": "str",
+        "metrics": "list",
+        "acceptance_criteria": "dict",
+        "results": "dict"
+      },
+      "ranges": {
+        "results.accuracy": [
+          0,
+          1
+        ],
+        "results.precision": [
+          0,
+          1
+        ],
+        "results.recall": [
+          0,
+          1
+        ],
+        "results.f1_score": [
+          0,
+          1
+        ],
+        "results.roc_auc": [
+          0,
+          1
+        ],
+        "test_dataset.sample_count": [
+          1,
+          1000000000
+        ]
+      }
+    },
+    {
+      "id": "R08",
+      "title": "Опис можливостей моделі",
+      "legal_basis": {
+        "article": "13",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "model_card.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "intended_use",
+        "limitations",
+        "interpretation"
+      ],
+      "recommendation": "Підготувати або доповнити model_card.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "intended_use": "str",
+        "limitations": "str",
+        "interpretation": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R09",
+      "title": "Опис людського нагляду",
+      "legal_basis": {
+        "article": "14",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "human_oversight.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "responsible_roles",
+        "control_procedure",
+        "intervention"
+      ],
+      "recommendation": "Підготувати або доповнити human_oversight.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "responsible_roles": "list",
+        "control_procedure": "str",
+        "intervention": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R10",
+      "title": "Опис журналювання",
+      "legal_basis": {
+        "article": "12",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "logging_policy.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "event_types",
+        "retention_policy",
+        "storage_method"
+      ],
+      "recommendation": "Підготувати або доповнити logging_policy.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "event_types": "list",
+        "retention_policy": "str",
+        "storage_method": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R11",
+      "title": "Звіт про перевірку стійкості",
+      "legal_basis": {
+        "article": "15",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "robustness_report.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "scenarios",
+        "criteria",
+        "results"
+      ],
+      "recommendation": "Підготувати або доповнити robustness_report.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "scenarios": "list",
+        "criteria": "dict",
+        "results": "dict"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R12",
+      "title": "Опис заходів кібербезпеки",
+      "legal_basis": {
+        "article": "15",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "cybersecurity.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "threats",
+        "controls",
+        "limitations"
+      ],
+      "recommendation": "Підготувати або доповнити cybersecurity.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "threats": "list",
+        "controls": "list",
+        "limitations": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R13",
+      "title": "Історія змін",
+      "legal_basis": {
+        "article": "11",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "change_history.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "changes"
+      ],
+      "recommendation": "Підготувати або доповнити change_history.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "changes": "list"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R14",
+      "title": "План моніторингу",
+      "legal_basis": {
+        "article": "72",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "monitoring_plan.json",
+      "check_type": "required_fields",
+      "required_fields": [
+        "indicators",
+        "frequency",
+        "response_procedure"
+      ],
+      "recommendation": "Підготувати або доповнити monitoring_plan.json; перевірити достовірність і достатність відомостей.",
+      "field_types": {
+        "indicators": "list",
+        "frequency": "str",
+        "response_procedure": "str"
+      },
+      "ranges": {}
+    },
+    {
+      "id": "R15",
+      "title": "Узгодженість версій документації",
+      "legal_basis": {
+        "article": "11",
+        "annex": "IV",
+        "reference": "Regulation (EU) 2024/1689"
+      },
+      "conditions": {
+        "risk_level": "high",
+        "operator_role": "provider"
+      },
+      "document": "",
+      "check_type": "consistency",
+      "required_fields": [],
+      "recommendation": "Уточнити ідентифікатори, відновити відсутні документи та актуалізувати матеріали для поточної версії моделі."
+    }
+  ]
+}

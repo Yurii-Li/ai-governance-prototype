@@ -1,0 +1,13 @@
+{
+  "project_id": "ML-001",
+  "system_name": "Credit Risk Classifier — навчальний приклад",
+  "intended_purpose": "Умовне оцінювання кредитоспроможності фізичних осіб; синтетичні дані, не для реальних рішень.",
+  "application_domain": "credit_scoring",
+  "operator_role": "provider",
+  "risk_level": "other",
+  "ml_task": "binary_classification",
+  "training_data_used": true,
+  "lifecycle_stage": "testing",
+  "model_version": "1.0.0",
+  "article_50_applicable": false
+}
