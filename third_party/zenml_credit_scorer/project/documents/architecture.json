@@ -1,0 +1,34 @@
+{
+  "document_id": "ZEN-CS/releases/cf52cd4e/annex_iv.md#1b-2c",
+  "project_id": "ZEN-CS",
+  "document_type": "architecture",
+  "document_version": "cf52cd4e-5bc2-45e9-b24d-ad5f2902829f",
+  "model_version": "1.3.0",
+  "created_at": "2025-05-22",
+  "updated_at": "2025-05-22",
+  "author": "ZenML GmbH",
+  "artifact_refs": [],
+  "source_refs": [
+    "annex_iv.md 1(b)",
+    "annex_iv.md 1(d)",
+    "annex_iv.md 1(e)",
+    "annex_iv.md 2(a)",
+    "annex_iv.md 2(c)"
+  ],
+  "components": [
+    "Stack local-s3: alerter deployer_slack_alerter (slack)",
+    "Stack local-s3: orchestrator default (local)",
+    "Stack local-s3: data validator whylogs_data_validator (whylogs)",
+    "Stack local-s3: artifact store aws-zenml-dev (s3)",
+    "Pipeline feature_engineering: ingest, data_profiler, data_splitter, data_preprocessor",
+    "Pipeline training: train_model, evaluate_model, risk_assessment",
+    "Pipeline deployment: approve_deployment, modal_deployment, generate_annex_iv_documentation",
+    "Deployment: Modal + FastAPI (serverless API, auto-scaling), 2 vCPU, 1 GB RAM"
+  ],
+  "interactions": [
+    "ingest -> data_profiler (whylogs profile) and data_splitter -> data_preprocessor -> train_df, test_df",
+    "train_model -> credit_scorer, optimal_threshold -> evaluate_model -> evaluation_results -> risk_assessment -> risk_scores",
+    "evaluation_results + risk_scores -> approve_deployment -> approval_record -> modal_deployment -> deployment_info",
+    "The system processes applicant data through a standardized input format and provides credit risk scores through a REST API; it integrates with ZenML for model versioning and deployment management, and Modal for serverless deployment."
+  ]
+}

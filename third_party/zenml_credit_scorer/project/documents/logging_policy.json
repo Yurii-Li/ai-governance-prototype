@@ -1,0 +1,21 @@
+{
+  "document_id": "ZEN-CS/docs/pipeline_logs/log_config.json",
+  "project_id": "ZEN-CS",
+  "document_type": "logging_policy",
+  "document_version": "396126c",
+  "created_at": "2025-05-20",
+  "updated_at": "2025-05-20",
+  "author": "ZenML GmbH",
+  "artifact_refs": [],
+  "source_refs": [
+    "docs/pipeline_logs/log_config.json",
+    "docs/risk/incident_log.json",
+    "log_metadata.json"
+  ],
+  "event_types": [
+    "root logger level INFO",
+    "Bias detected in model evaluation"
+  ],
+  "retention_policy": "3650 days, policy preserve_all: EU AI Act Article 12 compliance - 10-year retention period for all logs",
+  "storage_method": "logging.handlers.RotatingFileHandler -> docs/pipeline_logs/application.log (maxBytes 10485760, backupCount 10); backup_location secure_archive"
+}

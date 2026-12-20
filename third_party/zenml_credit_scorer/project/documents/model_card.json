@@ -1,0 +1,18 @@
+{
+  "document_id": "ZEN-CS/releases/cf52cd4e/model_card.md",
+  "project_id": "ZEN-CS",
+  "document_type": "model_card",
+  "document_version": "2025-05-22",
+  "model_version": "2025-05-22",
+  "created_at": "2025-05-22",
+  "updated_at": "2025-05-22",
+  "author": "ZenML GmbH",
+  "artifact_refs": [],
+  "source_refs": [
+    "model_card.md"
+  ],
+  "model_id": "bff4d94d",
+  "intended_use": "This model is designed to assist financial institutions in assessing credit risk for loan applicants. It predicts the probability of loan default based on applicant financial and demographic data. The primary use case is to support human decision-makers in loan approval processes.",
+  "limitations": "Model performance may degrade when faced with economic conditions significantly different from the training period; limited validation on certain demographic groups due to data availability; does not incorporate alternative credit data (utility payments, rent history); may not generalize well to loan types or amounts significantly different from training distribution.",
+  "interpretation": "Model outputs a probability score (0-1). Recommended thresholds: low risk 0.0-0.3, medium risk 0.3-0.6, high risk 0.6-1.0."
+}

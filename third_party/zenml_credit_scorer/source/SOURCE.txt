@@ -1,0 +1,5 @@
+Repository: https://github.com/zenml-io/zenml-projects
+Path: credit-scorer
+Commit: 793685d49e2cebec308dc264f2dabe223f8affbb
+Commit date: 2025-08-20T07:32:39Z
+License: Apache-2.0

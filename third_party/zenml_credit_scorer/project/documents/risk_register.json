@@ -1,0 +1,39 @@
+{
+  "document_id": "ZEN-CS/releases/cf52cd4e/risk_scores.yaml",
+  "project_id": "ZEN-CS",
+  "document_type": "risk_register",
+  "document_version": "cf52cd4e-5bc2-45e9-b24d-ad5f2902829f",
+  "created_at": "2025-05-22",
+  "updated_at": "2025-05-23",
+  "author": "ZenML GmbH",
+  "artifact_refs": [],
+  "source_refs": [
+    "risk_scores.yaml",
+    "docs/risk/risk_register.xlsx",
+    "annex_iv.md 5"
+  ],
+  "risks": [
+    {
+      "id": "BIAS_PROTECTED_GROUPS",
+      "description": "Unfair bias against protected demographic groups",
+      "severity": "high"
+    },
+    {
+      "id": "DRIFT_VULNERABILITY",
+      "description": "ROC-AUC risk proxy > 0.3 indicates drift fragility",
+      "severity": "medium"
+    },
+    {
+      "id": "LOW_ACCURACY",
+      "description": "Model accuracy below 0.75",
+      "severity": "medium",
+      "source": "risk_register.xlsx"
+    }
+  ],
+  "assessment_method": "Standardized scoring matrix evaluates likelihood and impact of each risk (annex_iv.md 5); scores: overall 0.65, risk_auc 0.5, risk_bias 0.8 (risk_scores.yaml).",
+  "mitigation_measures": [
+    "Re-sample training data; add fairness constraints or post-processing techniques",
+    "Enable drift monitoring; schedule periodic retraining",
+    "Collect more data; tune hyper-parameters"
+  ]
+}

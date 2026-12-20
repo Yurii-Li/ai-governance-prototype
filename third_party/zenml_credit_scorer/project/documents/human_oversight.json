@@ -1,0 +1,27 @@
+{
+  "document_id": "ZEN-CS/releases/cf52cd4e/approval_record.json",
+  "project_id": "ZEN-CS",
+  "document_type": "human_oversight",
+  "document_version": "approval_2025-05-22T19-11-24.037949",
+  "model_version": "cf52cd4e-5bc2-45e9-b24d-ad5f2902829f",
+  "created_at": "2025-05-22",
+  "updated_at": "2025-05-22",
+  "author": "ZenML GmbH",
+  "artifact_refs": [
+    "artifacts/approval_record.json"
+  ],
+  "source_refs": [
+    "approval_record.json",
+    "annex_iv.md 2(e)",
+    "docs/templates/qms/roles_and_responsibilities.md"
+  ],
+  "responsible_roles": [
+    "AI Compliance Officer (named individual: TBD)",
+    "ML Engineering Lead (TBD)",
+    "Data Governance Manager (TBD)",
+    "Quality Assurance Lead (TBD)",
+    "Incident Response Manager (TBD)"
+  ],
+  "control_procedure": "Human oversight is implemented through a mandatory approval workflow before any deployment (annex_iv.md 2(e)); approval thresholds: accuracy 0.7, disparate impact 0.8, risk score 0.6.",
+  "intervention": "Human override via Slack for model cf52cd4e-5bc2-45e9-b24d-ad5f2902829f; approved=True, criteria_met=False, failed_criteria=['Fairness', 'Risk'], approver=human_via_slack"
+}

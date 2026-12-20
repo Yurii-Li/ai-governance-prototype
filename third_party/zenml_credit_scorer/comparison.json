@@ -1,0 +1,179 @@
+{
+  "report_id": "20261220T123236_bdffb1db",
+  "summary": {
+    "total": 15,
+    "automated": 15,
+    "passed": 3,
+    "completeness_pct": 20.0,
+    "counts": {
+      "PASSED": 3,
+      "MISSING": 1,
+      "INCOMPLETE": 7,
+      "INVALID": 0,
+      "MISMATCH": 4,
+      "NOT_APPLICABLE": 0,
+      "UNKNOWN": 0,
+      "MANUAL_REVIEW": 0
+    }
+  },
+  "confusion": {
+    "TP": 12,
+    "FP": 0,
+    "FN": 1,
+    "TN": 2
+  },
+  "metrics": {
+    "accuracy": 0.9333333333333333,
+    "precision": 1.0,
+    "recall": 0.9230769230769231,
+    "f1": 0.9600000000000001,
+    "specificity": 1.0
+  },
+  "rows": [
+    {
+      "rule": "R01",
+      "status": "PASSED",
+      "missing_fields": [],
+      "details": "Формальні критерії правила виконано.",
+      "manual_deficiency": true,
+      "outcome": "FN"
+    },
+    {
+      "rule": "R02",
+      "status": "PASSED",
+      "missing_fields": [],
+      "details": "Формальні критерії правила виконано.",
+      "manual_deficiency": false,
+      "outcome": "TN"
+    },
+    {
+      "rule": "R03",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "model_version"
+      ],
+      "details": "Відсутні або порожні поля: model_version",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R04",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "dataset_version"
+      ],
+      "details": "Відсутні або порожні поля: dataset_version",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R05",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "model_version",
+        "duplicate_rows",
+        "findings"
+      ],
+      "details": "Відсутні або порожні поля: model_version, duplicate_rows, findings",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R06",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "model_version"
+      ],
+      "details": "Відсутні або порожні поля: model_version",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R07",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "model_version",
+        "test_dataset.dataset_id",
+        "test_dataset.dataset_version"
+      ],
+      "details": "Відсутні або порожні поля: model_version, test_dataset.dataset_id, test_dataset.dataset_version",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R08",
+      "status": "MISMATCH",
+      "missing_fields": [],
+      "details": "model_version: 2025-05-22 ≠ 1.3.0",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R09",
+      "status": "MISMATCH",
+      "missing_fields": [],
+      "details": "model_version: cf52cd4e-5bc2-45e9-b24d-ad5f2902829f ≠ 1.3.0",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R10",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "model_version"
+      ],
+      "details": "Відсутні або порожні поля: model_version",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R11",
+      "status": "MISSING",
+      "missing_fields": [],
+      "details": "Не знайдено документа.",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R12",
+      "status": "INCOMPLETE",
+      "missing_fields": [
+        "limitations"
+      ],
+      "details": "Відсутні або порожні поля: limitations",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R13",
+      "status": "PASSED",
+      "missing_fields": [],
+      "details": "Формальні критерії правила виконано.",
+      "manual_deficiency": false,
+      "outcome": "TN"
+    },
+    {
+      "rule": "R14",
+      "status": "MISMATCH",
+      "missing_fields": [],
+      "details": "model_version: unknown ≠ 1.3.0",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    },
+    {
+      "rule": "R15",
+      "status": "MISMATCH",
+      "missing_fields": [
+        "risk_register.json:model_version",
+        "data_quality_report.json:model_version",
+        "training_report.json:model_version",
+        "testing_report.json:model_version",
+        "logging_policy.json:model_version",
+        "robustness_report.json"
+      ],
+      "details": "Розбіжності: model_card.json:model_version, human_oversight.json:model_version, monitoring_plan.json:model_version; Недоступні відомості: risk_register.json:model_version, data_quality_report.json:model_version, training_report.json:model_version, testing_report.json:model_version, logging_policy.json:model_version, robustness_report.json",
+      "manual_deficiency": true,
+      "outcome": "TP"
+    }
+  ]
+}

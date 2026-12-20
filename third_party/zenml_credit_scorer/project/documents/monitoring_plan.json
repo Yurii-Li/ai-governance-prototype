@@ -1,0 +1,25 @@
+{
+  "document_id": "ZEN-CS/releases/cf52cd4e/monitoring_plan.json",
+  "project_id": "ZEN-CS",
+  "document_type": "monitoring_plan",
+  "document_version": "monitoring_plan_2025-05-22T19-12-38.288688",
+  "model_version": "unknown",
+  "created_at": "2025-05-22",
+  "updated_at": "2025-05-22",
+  "author": "ZenML GmbH",
+  "artifact_refs": [],
+  "source_refs": [
+    "monitoring_plan.json"
+  ],
+  "indicators": [
+    "accuracy_drop: 0.7398571428571429",
+    "data_drift_score: 0.15",
+    "fairness_metrics: disparate_impact_min 0.8, disparate_impact_max 1.25"
+  ],
+  "frequency": "data_drift: daily; performance_evaluation: weekly; fairness_audit: monthly",
+  "response_procedure": "minor_drift: Log and monitor more frequently; significant_drift: Alert data science team and investigate; critical_issue: Trigger incident response and model reevaluation",
+  "responsible_parties": {
+    "monitoring_owner": "data_science_team@example.com",
+    "escalation_contact": "compliance_officer@example.com"
+  }
+}

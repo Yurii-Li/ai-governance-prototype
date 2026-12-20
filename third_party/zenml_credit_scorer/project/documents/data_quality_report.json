@@ -1,0 +1,24 @@
+{
+  "document_id": "ZEN-CS/releases/cf52cd4e/whylogs_profile.html",
+  "project_id": "ZEN-CS",
+  "document_type": "data_quality_report",
+  "document_version": "f8d2c2d",
+  "created_at": "2025-05-23",
+  "updated_at": "2025-05-23",
+  "author": "ZenML GmbH",
+  "artifact_refs": [
+    "artifacts/whylogs_profile.html"
+  ],
+  "source_refs": [
+    "whylogs_profile.html",
+    "src/configs/feature_engineering.yaml"
+  ],
+  "missing_values": 21618,
+  "checks": [
+    "whylogs data profiling (data_quality_profile: True)",
+    "data schema validation (data_schema_validation: True)",
+    "minimum feature coverage 0.95"
+  ],
+  "observations": 479976,
+  "missing_percentage": 4.5
+}

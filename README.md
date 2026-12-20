@@ -51,6 +51,15 @@ python experiment/generate_demo.py --output regenerated_projects
 
 Скрипт генерує синтетичний набір даних (seed = 42, 2500 спостережень), навчає логістичну регресію та формує демонстраційні комплекти документів. Дані синтетичні й не містять інформації про реальних позичальників.
 
+## Перевірка на документації стороннього проєкту
+
+У каталозі [`third_party/zenml_credit_scorer`](third_party/zenml_credit_scorer/README.md) наведено перевірку модуля на документації відкритого проєкту ZenML Credit Scorer (Apache-2.0) і порівняння з ручною перевіркою: збіг висновків щодо наявності недоліків у 14 з 15 правил.
+
+```
+python third_party/zenml_credit_scorer/scripts/build_set.py
+python third_party/zenml_credit_scorer/scripts/run_check.py
+```
+
 ## Структура
 
 | Файл / каталог | Призначення |

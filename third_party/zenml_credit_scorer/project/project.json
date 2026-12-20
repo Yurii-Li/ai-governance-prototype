@@ -1,0 +1,13 @@
+{
+  "project_id": "ZEN-CS",
+  "system_name": "ZenML Credit Scorer (сторонній проєкт, run cf52cd4e)",
+  "intended_purpose": "To evaluate credit risk for loan applicants by providing an objective, fair, and transparent score based on financial history and demographic data.",
+  "application_domain": "credit_scoring",
+  "operator_role": "provider",
+  "risk_level": "high",
+  "ml_task": "binary_classification",
+  "training_data_used": true,
+  "lifecycle_stage": "deployment",
+  "model_version": "1.3.0",
+  "article_50_applicable": false
+}
